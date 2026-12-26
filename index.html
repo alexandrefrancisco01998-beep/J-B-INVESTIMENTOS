@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt" data-theme="light" class="has-navbar-fixed-top has-navbar-fixed-bottom">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>J&amp;B Investimentos | Monapo Vila</title>
+<meta name="description" content="Peixe, carnes, iogurtes, leite, sumos e mercearia na J&amp;B Investimentos, Monapo Vila.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@1.0.2/css/bulma.min.css">
+<style>
+/* Sem scroll horizontal */
+html, body { overflow-x: hidden; max-width: 100%; }
+img { max-width: 100%; }
+.navbar-brand { overflow: hidden; }
+.navbar-brand .navbar-item { min-width: 0; flex-shrink: 1; }
+.button, .tag { white-space: normal; height: auto; min-height: 2.5em; }
+</style>
+</head>
+<body>
+<nav class="navbar is-fixed-top has-shadow" aria-label="Cabeçalho">
+ <div class="navbar-brand is-justify-content-center is-flex-grow-1"><button id="voltar" class="button is-white is-hidden m-2" aria-label="Voltar"><span class="icon"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg></span></button><a class="navbar-item has-text-weight-bold is-size-5 is-size-2-tablet-only" href="#inicio">J&amp;B Investimentos</a></div>
+</nav>
+<header id="inicio" class="is-relative">
+ <picture><source media="(min-width:1024px)" srcset="img/topo-largo.jpg"><img class="is-block" src="img/topo.jpg" alt="Peixe fresco à venda" width="900" height="1125"></picture>
+ <div class="is-overlay is-flex is-flex-direction-column is-justify-content-flex-end p-5">
+  <h1 class="title is-2 has-text-white is-size-1-tablet-only">Comida fresca para a sua família, em Monapo Vila</h1>
+  <p class="subtitle has-text-white is-size-3-tablet-only">Peixe, carnes, leite, sumos e mercearia.</p>
+  <a class="button is-warning is-medium is-fullwidth is-rounded mb-2 is-size-3-tablet-only" href="https://wa.me/258847788298?text=Ol%C3%A1%20J%26B%21%20Quero%20fazer%20uma%20encomenda."><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 01-13 8l-5 1 1-5a9 9 0 1117-4z"/></svg></span><span>Encomendar</span></a>
+  <a class="button is-white is-medium is-fullwidth is-rounded is-size-3-tablet-only" href="#produtos"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg></span><span>Ver produtos</span></a>
+ </div>
+</header>
+<main id="pagina">
+<section id="produtos" class="section"><div class="container"><h2 class="title is-3 is-size-4-mobile is-size-2-tablet-only">O que vendemos</h2>
+<p class="notification is-warning is-light p-3 is-size-4-tablet-only">Demonstração: preços e quantidades são fictícios.</p>
+<div id="lista" class="columns is-multiline is-mobile is-1-mobile"></div></div></section>
+<section id="loja" class="section"><div class="container"><h2 class="title is-3 is-size-4-mobile is-size-2-tablet-only">Atendimento de perto</h2>
+<p class="is-size-5 mb-5">Servimos famílias e revendedores de Monapo.</p>
+<div class="columns is-desktop"><div class="column"><img class="box p-0" src="img/entrega.jpg" alt="Entrega de refrescos a um cliente"></div>
+<div class="column"><img class="box p-0" src="img/caixas.jpg" alt="Cliente a levar caixas de produtos"></div></div></div></section>
+<section id="vaga" class="section"><div class="container"><div class="notification is-warning is-light">
+<h2 class="title is-3 is-size-4-mobile is-size-2-tablet-only">Estamos a contratar</h2>
+<p class="is-size-7-mobile is-size-4-tablet-only">Jovem de 18 a 30 anos para o nosso quadro de colaboradores.</p>
+<div class="content mt-3 is-size-4-tablet-only"><ul><li>Saber ler e escrever</li><li>Saber trabalhar com computador</li><li>Ser flexível e dinâmico</li></ul></div>
+<p class="mb-4"><strong>Candidaturas de 24/12/2026 a 30/12/2026.</strong></p>
+<a class="button is-warning is-fullwidth is-size-3-tablet-only" href="https://wa.me/258847788298?text=Ol%C3%A1%20J%26B%21%20Quero%20candidatar-me%20%C3%A0%20vaga."><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 01-13 8l-5 1 1-5a9 9 0 1117-4z"/></svg></span><span>Candidatar-me</span></a></div></div></section>
+</main>
+<footer id="contactos" class="footer"><div class="container"><h2 class="title is-3 is-size-4-mobile is-size-2-tablet-only">Fale connosco</h2>
+<p class="is-size-5">Monapo Vila, Nampula, Moçambique</p>
+<div class="buttons mt-4"><a class="button is-warning is-fullwidth is-size-3-tablet-only" href="tel:+258847788298"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></svg></span><span>Ligar 84 778 8298</span></a>
+<a class="button is-warning is-fullwidth is-size-3-tablet-only" href="tel:+258877788299"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></svg></span><span>Ligar 87 778 8299</span></a>
+<a class="button is-success is-fullwidth is-size-3-tablet-only" href="https://wa.me/258847788298?text=Ol%C3%A1%20J%26B%21"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 01-13 8l-5 1 1-5a9 9 0 1117-4z"/></svg></span><span>WhatsApp</span></a></div>
+<p class="mt-5">© <span id="ano">2026</span> J&amp;B Investimentos</p>
+<p class="is-size-7 mt-3">Fotos via Wikimedia Commons (recortadas no ecrã): <a href="https://commons.wikimedia.org/wiki/File:Thai_jasmine_rice_uncooked.jpg">arroz, Takeaway, CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Bowl_of_white_sugar.jpg">açúcar, Douglas P Perkins, CC BY 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Maize_flour.jpg">farinha, Hajia Hijjah, CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Savons_en_train_de_s%C3%A9cher_par_David_Damour.jpg">sabão, David Damour, CC BY 4.0</a>.</p></div></footer>
+<nav class="navbar is-fixed-bottom has-shadow" aria-label="Navegação rápida">
+ <div class="navbar-brand is-flex-grow-1">
+  <a class="navbar-item is-flex-grow-1 is-justify-content-center px-1 is-size-7 has-text-weight-bold is-size-4-tablet-only is-flex-direction-column" href="#inicio"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8v10H3z"/></svg></span><span>Início</span></a>
+  <a class="navbar-item is-flex-grow-1 is-justify-content-center px-1 is-size-7 has-text-weight-bold is-size-4-tablet-only is-flex-direction-column" href="#produtos"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></svg></span><span>Produtos</span></a>
+  <a class="navbar-item is-flex-grow-1 is-justify-content-center px-1 is-size-7 has-text-weight-bold is-size-4-tablet-only is-flex-direction-column" href="#loja"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v11h16V10M2 10l2-7h16l2 7z"/></svg></span><span>Loja</span></a>
+  <a class="navbar-item is-flex-grow-1 is-justify-content-center px-1 is-size-7 has-text-weight-bold is-size-4-tablet-only is-flex-direction-column" href="#vaga"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h18v13H3zM8 7V4h8v3"/></svg></span><span>Vaga</span></a>
+  <a class="navbar-item is-flex-grow-1 is-justify-content-center px-1 is-size-7 has-text-weight-bold is-size-4-tablet-only is-flex-direction-column" href="#contactos"><span class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h4l2 5-3 2a12 12 0 006 6l2-3 5 2v4a2 2 0 01-2 2A17 17 0 013 5a2 2 0 012-2z"/></svg></span><span>Contacto</span></a>
+ </div>
+</nav>
+<section id="detalhe" class="hero is-fullheight-with-navbar is-hidden" aria-live="polite">
+ <div class="hero-body is-align-items-flex-start px-4"><div class="container">
+  <div id="dFoto" class="mb-4"></div>
+  <h2 id="dNome" class="title is-3 is-size-1-tablet-only"></h2>
+  <p id="dPreco" class="title is-4 has-text-success is-size-2-tablet-only"></p>
+  <p id="dInfo" class="is-size-5 mb-3 is-size-3-tablet-only"></p>
+  <p id="dStock" class="tag is-warning is-medium mb-4 is-size-4-tablet-only"></p>
+  <a id="dComprar" class="button is-warning is-large is-fullwidth has-text-weight-bold"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2 12h11l3-8H6M9 20h.01M17 20h.01"/></svg></span><span>Comprar</span></a>
+ </div></div>
+</section>
+<div id="oferta" class="modal" role="dialog" aria-modal="true" aria-labelledby="oTitulo">
+ <div class="modal-background"></div>
+ <div class="modal-content px-4"><div class="box has-text-centered">
+  <p id="oTitulo" class="title is-4 is-size-2-tablet-only">Quer que guardemos para si?</p>
+  <p id="oTexto" class="mb-4 is-size-3-tablet-only"></p>
+  <a id="oComprar" class="button is-warning is-fullwidth has-text-weight-bold mb-2 is-size-3-tablet-only"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 4h2l2 12h11l3-8H6M9 20h.01M17 20h.01"/></svg></span><span>Comprar agora</span></a>
+  <button id="oSair" class="button is-light is-fullwidth is-size-3-tablet-only"><span class="icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><span>Não, obrigado</span></button>
+ </div></div>
+</div>
+<script src="script.js"></script>
+</body></html>
